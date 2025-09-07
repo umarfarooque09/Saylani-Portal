@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMIT - Student Portal</title>
+    <link rel="stylesheet" href="../css/attendance.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="smit">
+                <img src="../assets/images/saylani.png" alt="SMIT LOGO">
+                <button>
+                    < </button>
+            </div>
+            <div class="main">
+                <ul>
+                    <li><a href="./index.html"><button><img src="../assets/images/dashboard (1).png"
+                                    alt="dashboard-symbol"><span>Dashboard</span></button></a></li>
+                    <li><a href="./course.html"><button><img src="../assets/images/assignment.png"
+                                    alt=""><span>Courses</span></button></a></li>
+                    <li><a href="#"><button class="active"><img src="../assets/images/calendar.png"
+                                    alt=""><span>Attendance</span></button></a></li>
+                    <li><a href="./payment.html"><button><img src="../assets/images/card.png" alt=""><span>Payment</span></button></a>
+                    </li>
+                    <li><a href="./assignment.html"><button><img src="../assets/images/homework.png"
+                                    alt=""><span>Assignment</span></button></a></li>
+                    <li><a href="./quiz.html"><button><img src="../assets/images/school.png" alt=""><span>Quiz</span></button></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="nav-foot">
+                <span>M. UMAR FAROOQ... </span>
+                <img src="../assets/images/linkedin profile.png" alt="My Picture">
+            </div>
+
+
+        </nav>
+
+
+    </header>
+    <div class="mobile-top-nav">
+
+
+        <img src="../assets/images/linkedin profile.png" alt="Profile Picture">
+        <i class="fas fa-bell"></i>
+
+    </div>
+
+
+    <div class="main-section">
+        <div class="dash">
+             <div class="heading-dash">
+            <h2>Attendance</h2>
+
+            <select name="courses" id="courses" class="top-select">
+                <option value="visibilty" class="top-option">WEB AND MOBILE APP DEVELOPMENT - Batch 7</option>
+            </select>
+        </div>
+
+           <div class="attendance-divs">
+                 <div class="attendance">
+                    <div class="attendance-p-h3">
+                        <p>33</p>
+                        <h3>Total Classes</h3>
+                    </div>
+                    <div class="attendance-img img2">
+                      <i class="far fa-calendar" style="color: gray;"></i>
+                    </div>
+                </div>
+          
+                <div class="attendance">
+                    <div class="attendance-p-h3">
+                        <p>27</p>
+                        <h3>Present</h3>
+                    </div>
+                    <div class="attendance-img img2">
+                       <i class="fas fa-check" style="color: rgba(0, 128, 0, 0.724);"></i>
+                    </div>
+                </div>
+           
+                <div class="attendance">
+                    <div class="attendance-p-h3">
+                        <p>0</p>
+                        <h3>Leave</h3>
+                    </div>
+                    <div class="attendance-img img2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x h-5 w-5 sm:h-6 sm:w-6 text-clr_amber"  style="color: orange;"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6" style="color: orange;"></path><path d="m9 9 6 6" style="color: orange;" ></path></svg>
+                    </div>
+                </div>
+          
+                <div class="attendance">
+                    <div class="attendance-p-h3">
+                        <p>6</p>
+                        <h3>Absent</h3>
+                    </div>
+                    <div class="attendance-img img2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x h-5 w-5 sm:h-6 sm:w-6 text-clr_amber" style="color: red;"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"  style="color: red;"></path><path d="m9 9 6 6  style="color: red;"></path></svg>
+                    </div>
+                </div>
+                </div>
+          
+<div class="graph">
+    <div class="heading-graph">
+        <h2>Attendance Overview</h2>
+    </div>
+    <div class="line-graph">
+<div class="actual-graph"></div>
+ <div class="white-graph"></div>
+<p>Your attendance is good. Keep it up!</p>
+    </div>
+</div>
+
+  <div class="attendance-details">
+            <h2>Attendance Details</h2>
+
+            <select name="courses" id="courses" class="bottom-select">
+                <option value="aug" class="top-option  bottom-option">Aug 2025</option>
+                <option value="Jul" class="top-option bottom-option">Jul 2025</option>
+                <option value="Jun" class="top-option bottom-option">Jun 2025</option>
+                <option value="May" class="top-option bottom-option">May 2025</option>
+                <option value="Apr" class="top-option bottom-option">Apr 2025</option>
+            </select>
+             
+        </div>
+<div class="fee-details">
+                    <table>
+                        <tr>
+                            <td class="td1 table-head">Class</td>
+                            <td class="table-head">Date</td>
+                            <td class="td3 table-head">Status</td>
+
+                        </tr>
+                        </table>
+                        <table>
+                        <tr>
+                            <td class="td1">1</td>
+                            <td>Fri, Aug 1, 2025</td>
+                            <td class="present">Present</td>
+                        </tr>
+                        </table>
+                        <table>
+                        <tr>
+                            <td class="td1">2</td>
+                            <td>Sat, Aug 2, 2025</td>
+                            <td class="present">Present</td>
+                        </tr>
+                        </table>
+<table>
+                        <tr>
+                            <td class="td1">3</td>
+                            <td>Fri, Aug 8, 2025</td>
+                            <td class="present">Present</td>
+                        </tr>
+                        </table>
+<table>
+                        <tr>
+                            <td class="td1">4</td>
+                            <td>Sat, Aug 9, 2025</td>
+                            <td class="present">Present</td>
+                        </tr>
+                        </table>
+<table>
+                        <tr>
+                            <td class="td1">5</td>
+                            <td>Fri, Aug 15, 2025</td>
+                            <td class="present">Present</td>
+                        </tr>
+                        </table>
+<table>
+                        <tr>
+                            <td class="td1">6</td>
+                            <td>Sat, Aug 16, 2025</td>
+                            <td class="present">Present</td>
+                        </tr>
+                        </table>
+<table>
+                        <tr>
+                            <td class="td1">7</td>
+                            <td>Fri, Aug 22, 2025</td>
+                            <td class="present">Present</td>
+                        </tr>
+                        </table>
+<table>
+                        <tr>
+                            <td class="td1">8</td>
+                            <td>Sat, Aug 23, 2025</td>
+                            <td class="present">Present</td>
+                        </tr>
+                        </table>
+<table>
+                        <tr>
+                            <td class="td1">9</td>
+                            <td>Fri, Aug 29, 2025</td>
+                            <td class="absent">Absent</td>
+                        </tr>
+
+                    </table>
+                </div>
+        </div>
+        </div>
+        <div class="mobile-bottom-nav">
+            <a href="./index.html" class="first-a"><img src="../assets/images/home.png" alt=""></a>
+            <a href="./course.html" class="a-a"><img src="../assets/images/assignment.png" alt=""></a>
+            <a href="./payment.html" class="a-a"><img src="../assets/images/card.png" alt=""></a>
+            <a href="./quiz.html" class="a-a"><img src="../assets/images/school.png" alt=""></a>
+            <a href="./assignment.html" class="last-a"><img src="../assets/images/homework.png" alt=""></a>
+        </div>
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="./css/style.css">
+<script src="./javascript/form.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+         
+            <img src="./assets/images/saylani.png" alt="SMIT LOGO">
+            <p>Student Portal</p>
+           
+        </nav>
+    </header>
+    <main>
+    <div class="main">
+    <div class="toggle-buttons">
+     <button id="btn1" class="active toggle one" onclick="showForm('form1', this)">Login</button>
+  <button id="btn2" class="disable toggle two" onclick="showForm('form2', this)">Create a Password</button>
+</div>
+  <div id="form1" class="form-container">
+    <h3>Login</h3>
+    <p>Kindly provide the CNIC number and password used during SMIT course registration.</p>
+    <form method="post" action="./submit/submit.html" class=".form">
+        <label for="cnic">CNIC <sup>*</sup></label>
+     <input type="number" id="cnic">
+      <label for="password">Password <sup>*</sup></label>
+      <input type="password" id="password" required minlength="8" maxlength="12">
+      <button type="submit" class="login">Login</button>
+    </form>
+    <form action="./submit/submit.html" method="post" class="teacher">
+    <button type="submit" class="as-teach">Login as teacher</button>
+    </form>
+  </div>
+
+  <div id="form2" class="form-container2">
+    <h3>Create a Password</h3>
+    <p>Kindly provide the CNIC number and DOB used during SMIT course registration.</p>
+    <form method="post" action="./submit/index.html" class=".form">
+        <label for="first-cnic">CNIC <sup>*</sup></label>
+      <input type="number" id="first-cnic">
+      <label for="dob">DOB *</label>
+      <input type="date">
+      <label for="create-password">Password <sup>*</sup></label>
+      <input type="password" id="create-password" required minlength="8" maxlength="12">
+      <button type="submit" class="login">Submit</button>
+    </form>
+  </div>
+</div>
+</main>
+ <footer>
+  
+   <p> © 2025 All rights reserved | Developed by <strong>Muhammad Umar Farooque</strong></p>
+  
+  </footer>
+</body>
+</html>

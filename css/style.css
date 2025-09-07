@@ -1,0 +1,490 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    width: 100%;
+    height: 100%;
+    margin-top: 5px;
+
+}
+
+
+img{
+ width: 120px;
+ height: 75.95;
+ display: block;
+ margin: 0px auto;
+}
+
+header p{
+    font-size: 18px;
+ height: 24px;
+ width:100%;
+ 
+      text-align: center;
+      
+}
+
+.main{
+
+height: 427.33px;
+width:410px;
+margin: 10px auto;
+
+
+}
+
+.toggle-buttons{
+    width: 100%;
+    border-radius: 8px;
+    background-color: rgba(128, 128, 128, 0.274);
+   margin-bottom: 10px;
+  margin-left: 2%;
+}
+
+.toggle {
+     width: 48%;
+     height: 32px;
+      border: none;
+      cursor: pointer;
+background-color: rgba(128, 128, 128, 0);
+      color: black;
+      border-radius: 8px;
+      margin: 3px;
+      font-size: 14px;
+      padding: 4px 12px;
+    }
+
+    .active {
+      background-color: white;
+      border: none;
+      
+    }
+.disable{
+    color: rgb(103, 102, 102);
+}
+    .form-container,.form-container2 {
+        color: black;
+      display: none;
+      margin-top: 20px;
+      padding: 24px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      height: 300px;
+      width: 93%;
+    }
+
+    #form1 {
+       
+      display: block; /* show Form 1 by default */
+    }
+
+#form1, #form2{
+    margin:5px auto ;
+
+}
+
+.form-container>p, .form-container2>p{
+    color: #737373;
+    margin-top: 6px;
+    font-size: 19px;
+}
+.form{
+    width: 398.67px;
+    height:160px ;
+    padding:0 0px 24px ;
+    margin-left: 0;
+}
+   
+label{
+    display: block;
+    font-size: 14px;
+    margin-top: 20PX;
+    margin-bottom: 5PX;
+    font-size: 19px;
+}
+
+input{
+    width: 370.67px;
+    height: 36px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+input:focus{
+outline:1px solid black;
+}
+
+#form1 .login, #form2 .login{
+    background-color:#2b4f8c ;
+    color: #fafafa;
+    border: none;
+    width:97%;
+    height: 36px;
+    margin:20px 3px ;
+    border-radius:8px ;
+    font-size: 1.2em;
+}
+
+.teacher{
+    width: 424.67px;
+}
+
+.as-teach{
+    background-color: white;
+    color: black;
+    border: 1px solid gray;
+    width: 100%;
+    height: 36px;
+    margin: 20px -22px;
+    border-radius:8px ;
+    font-size: 1.1em;
+}
+#form2{
+    height: 370px;
+}
+
+footer{
+      
+     width:100%;
+     height: 50px;
+      background-color:#2b4f8c ;
+    color: #fafafa;
+      border-top: 1px solid #ccc;
+      
+      text-align: center;
+      margin: 0px auto;
+margin-top: 50px;
+    }
+
+    footer>p{
+        margin-top: 15px;
+        display: inline-block;
+       width: 100%;
+        font-size: 20px;
+    }
+
+    
+
+@media only screen and (max-width:481px){
+    footer{
+        display: none;
+    }
+}
+
+@media only screen and (max-width:595px){
+    footer>p{
+     font-size: 15px;
+    }
+}
+
+
+@media only screen and (max-width:409px){
+    nav{
+        width: 104%;
+    }
+}
+@media only screen and (max-width:400px){
+    nav{
+        width: 105%;
+    }
+}
+@media only screen and (max-width:395px){
+    nav{
+        width: 106%;
+    }
+}
+@media only screen and (max-width:390px){
+    nav{
+        width: 107%;
+    }
+}
+@media only screen and (max-width:385px){
+    nav{
+        width: 108%;
+    }
+}
+
+@media only screen and (max-width:380px){
+    nav{
+        width: 109%;
+    }
+}
+@media only screen and (max-width:375px){
+    nav{
+        width: 111%;
+    }
+}
+@media only screen and (max-width:370px){
+    nav{
+        width: 113%;
+    }
+}
+@media only screen and (max-width:365px){
+    nav{
+        width: 115%;
+    }
+}
+@media only screen and (max-width:360px){
+    nav{
+        width: 117%;
+    }
+}
+@media only screen and (max-width:355px){
+    nav{
+        width: 119%;
+    }
+}
+@media only screen and (max-width:350px){
+    nav{
+        width: 120%;
+    }
+}
+@media only screen and (max-width:345px){
+    nav{
+        width: 121%;
+    }
+}
+@media only screen and (max-width:340px){
+    nav{
+        width: 123%;
+    }
+}
+@media only screen and (max-width:335px){
+    nav{
+        width: 125%;
+    }
+}
+@media only screen and (max-width:330px){
+    nav{
+        width: 127%;
+    }
+}
+@media only screen and (max-width:325px){
+    nav{
+        width: 129%;
+    }
+}
+@media only screen and (max-width:320px){
+    nav{
+        width: 131%;
+    }
+}
+@media only screen and (max-width:315px){
+    nav{
+        width: 133%;
+    }
+}
+@media only screen and (max-width:310px){
+    nav{
+        width: 135%;
+    }
+}
+
+@media only screen and (max-width:305px){
+    nav{
+        width: 137%;
+    }
+}
+@media only screen and (max-width:300px){
+    nav{
+        width: 141%;
+    }
+}
+@media only screen and (max-width:295px){
+    nav{
+        width: 143%;
+    }
+}
+@media only screen and (max-width:290px){
+    nav{
+        width: 145%;
+    }
+}
+@media only screen and (max-width:285px){
+    nav{
+        width: 147%;
+    }
+}
+@media only screen and (max-width:280px){
+    nav{
+        width: 149%;
+    }
+}
+@media only screen and (max-width:275px){
+    nav{
+        width: 151%;
+    }
+}
+@media only screen and (max-width:270px){
+    nav{
+        width: 153%;
+    }
+}
+@media only screen and (max-width:265px){
+    nav{
+        width: 155%;
+    }
+}
+@media only screen and (max-width:260px){
+    nav{
+        width: 157%;
+    }
+}
+
+
+
+@media only screen and (max-width:255px){
+    nav{
+        width: 161%;
+    }
+}
+@media only screen and (max-width:250px){
+    nav{
+        width: 165%;
+    }
+}
+@media only screen and (max-width:245px){
+    nav{
+        width: 169%;
+    }
+}
+@media only screen and (max-width:240px){
+    nav{
+        width: 173%;
+    }
+}
+@media only screen and (max-width:235px){
+    nav{
+        width: 177%;
+    }
+}
+
+@media only screen and (max-width:230px){
+    nav{
+        width: 181%;
+    }
+}
+@media only screen and (max-width:225px){
+    nav{
+        width: 185%;
+    }
+}
+@media only screen and (max-width:220px){
+    nav{
+        width: 189%;
+    }
+}
+@media only screen and (max-width:215px){
+    nav{
+        width: 193%;
+    }
+}
+@media only screen and (max-width:210px){
+    nav{
+        width: 198%;
+    }
+}
+@media only screen and (max-width:205px){
+    nav{
+        width: 203%;
+    }
+}
+@media only screen and (max-width:200px){
+    nav{
+        width: 208%;
+    }
+}
+@media only screen and (max-width:195px){
+    nav{
+        width: 213%;
+    }
+}
+@media only screen and (max-width:190px){
+    nav{
+        width: 218%;
+    }
+}
+@media only screen and (max-width:185px){
+    nav{
+        width: 230%;
+    }
+}
+@media only screen and (max-width:180px){
+    nav{
+        width: 235%;
+    }
+}
+@media only screen and (max-width:175px){
+    nav{
+        width: 240%;
+    }
+}
+@media only screen and (max-width:170px){
+    nav{
+        width: 245%;
+    }
+}
+@media only screen and (max-width:165px){
+    nav{
+        width: 255%;
+    }
+}
+@media only screen and (max-width:160px){
+    nav{
+        width: 270%;
+    }
+}
+
+@media only screen and (max-width:155px){
+    nav{
+        width: 280%;
+    }
+}
+@media only screen and (max-width:150px){
+    nav{
+        width: 290%;
+    }
+}
+@media only screen and (max-width:145px){
+    nav{
+        width: 300%;
+    }
+}
+@media only screen and (max-width:140px){
+    nav{
+        width: 310%;
+    }
+}
+@media only screen and (max-width:135px){
+    nav{
+        width: 330%;
+    }
+}
+@media only screen and (max-width:130px){
+    nav{
+        width: 340%;
+    }
+}
+@media only screen and (max-width:125px){
+    nav{
+        width: 357%;
+    }
+}
+@media only screen and (max-width:120px){
+    nav{
+        width: 360%;
+    }
+}
+@media only screen and (max-width:115px){
+    nav{
+        width: 363%;
+    }
+}
+@media only screen and (max-width:110px){
+    nav{
+        width: 373%;
+    }
+}
